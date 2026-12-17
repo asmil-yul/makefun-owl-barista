@@ -162,11 +162,13 @@ ell(mug_x - 128, mug_y - 44, mug_x + 128, mug_y + 44, fill=(255, 244, 226),
     outline=(160, 68, 54), width=sc(6))
 ell(mug_x - 112, mug_y - 36, mug_x + 112, mug_y + 36, fill=(122, 76, 46))  # coffee
 # the crooked heart: one lobe big, one small, tip bent sideways
-hx, hy = mug_x - 6, mug_y - 2
-ell(hx - 62, hy - 30, hx + 6, hy + 22, fill=(255, 244, 226))   # big left lobe
-ell(hx + 2, hy - 20, hx + 46, hy + 16, fill=(255, 244, 226))   # small right lobe
-poly([(hx - 58, hy + 2), (hx + 42, hy - 2), (hx + 34, hy + 34)], fill=(255, 244, 226))  # bent tip
-ell(hx - 30, hy - 16, hx - 6, hy + 2, fill=(255, 255, 255))
+hx, hy = mug_x - 8, mug_y - 2
+# enlarged so the crooked-heart gag reads at thumbnail size:
+# one huge lobe, one small lobe, tip bent far sideways
+ell(hx - 84, hy - 34, hx + 8, hy + 26, fill=(255, 244, 226))   # big left lobe
+ell(hx + 4, hy - 24, hx + 62, hy + 18, fill=(255, 244, 226))   # small right lobe
+poly([(hx - 80, hy + 4), (hx + 58, hy - 4), (hx + 52, hy + 38)], fill=(255, 244, 226))  # bent tip
+ell(hx - 44, hy - 20, hx - 10, hy + 2, fill=(255, 255, 255))
 # (milk stream is drawn last, in front of the wing)
 # pitcher tilted in the raised wing
 pitcher = Image.new("RGBA", (W, W), (0, 0, 0, 0))
